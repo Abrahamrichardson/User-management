@@ -1,0 +1,305 @@
+/* full page */
+.login-wrapper {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* bottom waves */
+.bg-shape {
+  position: absolute;
+  bottom: -10%;
+  width: 130%;
+  height: 60%;
+  background: #b01357;
+  z-index: 0;
+}
+
+.bg-left {
+  left: -20%;
+  transform: skewY(8deg);
+}
+
+.bg-right {
+  right: -20%;
+  transform: skewY(-10deg);
+}
+
+/* central card */
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: 70%;
+  max-width: 900px;
+  min-height: 430px;
+  background: #ffeaf5;
+  border-radius: 18px;
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+.login-left {
+  background: #fcd2e5;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo-box {
+  margin-bottom: 30px;
+}
+
+.logo-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #b01357;
+  letter-spacing: 0.5px;
+}
+
+.logo-subtitle {
+  margin: 0;
+  font-size: 16px;
+  color: #b01357;
+}
+
+.logo-tagline {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #8b1045;
+}
+
+/* simple “monitor + shield” illustration */
+.illustration-box {
+  position: relative;
+  align-self: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+.monitor {
+  width: 240px;
+  height: 170px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.monitor-screen {
+  flex: 1;
+  border-radius: 12px 12px 0 0;
+  background: #f6f8ff;
+  position: relative;
+  padding: 25px;
+}
+
+.user-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #c7e853;
+}
+
+.lock-icon {
+  position: absolute;
+  bottom: 18px;
+  right: 30px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 3px solid #00a1ff;
+}
+
+.monitor-stand {
+  height: 35px;
+  border-radius: 0 0 12px 12px;
+  background: #d81f66;
+}
+
+/* shield */
+.shield {
+  position: absolute;
+  right: -40px;
+  top: 35px;
+  width: 70px;
+  height: 80px;
+  background: #ffffff;
+  border-radius: 45px;
+  border-top-left-radius: 5px;
+  border-bottom-right-radius: 55px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* RIGHT SIDE */
+.login-right {
+  padding: 40px 55px;
+  background: #ffeaf5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.section-line {
+  width: 40px;
+  height: 4px;
+  border-radius: 4px;
+  background: #b01357;
+  margin-bottom: 18px;
+}
+
+.login-title {
+  margin: 0 0 30px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #371127;
+}
+
+.login-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #5b2039;
+}
+
+.field-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 4px;
+  border: 2px solid #b01357;
+  background: #fff;
+  outline: none;
+  font-size: 13px;
+}
+
+.field-input:focus {
+  box-shadow: 0 0 0 3px rgba(176, 19, 87, 0.15);
+}
+
+.error-text {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #ff3b30;
+}
+
+/* button */
+.login-btn {
+  margin-top: 12px;
+  padding: 10px 30px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  background: #b01357;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #910f47;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* small fade-in animation for the card */
+.login-card {
+  animation: cardEnter 0.7s ease-out;
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .login-card {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .login-left {
+    display: none; /* hide illustration on small screen */
+  }
+
+  .login-right {
+    padding: 35px 28px;
+  }
+}
+
+.register-text {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #5a2c47;
+  text-align: right;
+}
+
+.register-link {
+  color: #b01357;
+  cursor: pointer;
+  font-weight: 600;
+}
+.register-link:hover {
+  text-decoration: underline;
+}
+
+
+
+.register-btn {
+  margin-top: 12px;
+  padding: 10px 30px;
+  border-radius: 30px;
+  border: 2px solid #b01357;
+  background: transparent;
+  color: #b01357;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.register-btn:hover {
+  background: #b01357;
+  color: white;
+  transform: translateY(-1px);
+}

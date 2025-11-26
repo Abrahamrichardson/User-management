@@ -1,0 +1,482 @@
+/* MAIN WRAPPER */
+.manage-user-wrapper {
+  background: #f7d9e7;
+  min-height: 100vh;
+  padding: 30px;
+  font-family: "Inter", sans-serif;
+}
+
+/* BREADCRUMB */
+.breadcrumb-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.module-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #a20059;
+}
+
+.separator {
+  color: #d14a8d;
+  font-weight: bold;
+}
+
+.page-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #707070;
+}
+
+/* CARD BOX */
+.user-card {
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f2bdda;
+}
+
+/* TITLE */
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-top: 4px;
+  margin-bottom: 25px;
+  color: #666;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+/* SEARCH BAR */
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  width: 280px;
+  padding: 10px 36px;
+  border: 1px solid #d9a8c7;
+  border-radius: 22px;
+  outline: none;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.search-box input:focus {
+  border-color: #a90063;
+  box-shadow: 0 0 4px rgba(169, 0, 99, 0.3);
+}
+
+.search-icon {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  color: #a90063;
+}
+
+/* EXPORT BUTTONS */
+.export-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.export-btn {
+  padding: 7px 14px;
+  font-size: 13px;
+  border: 1px solid #b20068;
+  background: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.export-btn:hover {
+  background: #ffe1f0;
+}
+
+/* PAGE DROPDOWN */
+.page-dropdown {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #d9a8c7;
+}
+
+/* TABLE */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  color: #333;
+}
+
+.user-table thead {
+  background: #fff3f8;
+}
+
+.user-table th,
+.user-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #efd0e2;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* ROW HOVER */
+.user-table tbody tr:hover {
+  background: #fff7fc;
+}
+
+/* NAME COLUMN */
+.name-col {
+  font-weight: 600;
+  color: #a20059;
+}
+
+/* EMAIL COLUMN */
+.email-col {
+  color: #0068c9;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.email-col:hover {
+  color: #004c96;
+}
+
+/* TAG STYLES */
+.tag-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tag {
+  padding: 2px 10px;
+  font-size: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* TAG COLORS - EXACT LOOK */
+.tag.staff {
+  background: #ffe2e6;
+  color: #ff3d55;
+}
+
+.tag.enrollment {
+  background: #ffe7df;
+  color: #ea6e19;
+}
+
+.tag.payment {
+  background: #e5efff;
+  color: #2364ff;
+}
+
+.tag.report {
+  background: #e3ffff;
+  color: #00919a;
+}
+
+/* ACTION ICONS */
+.action-col {
+  display: flex;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.edit-icon {
+  color: #00a2ff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.edit-icon:hover {
+  color: #007bbd;
+}
+
+.delete-icon {
+  color: #ff3366;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-icon:hover {
+  color: #cc0044;
+}
+
+/* EMPTY ROW DISPLAY */
+.empty-row {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+}
+
+/* EDIT POPUP MODAL */
+.edit-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.edit-box {
+  background: #fff;
+  padding: 25px 35px;
+  width: 550px;                
+  max-height: 85vh;            
+  overflow-y: auto;            
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+}
+
+
+.edit-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border: 1px solid #c8a1bd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.edit-input:focus {
+  border-color: #b20068;
+}
+
+.edit-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.edit-save-btn {
+  background: #b20068;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-cancel-btn {
+  background: #ddd;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 25px;
+  padding: 15px 0;
+}
+
+.page-btn {
+  background: #b01357;          
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.page-btn:hover {
+  background: #c61b68;          
+}
+
+.page-btn:disabled {
+  background: #d98faf;          
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.page-info {
+  font-size: 15px;
+  font-weight: 600;
+  color: #b01357;               
+}
+
+
+
+/* ============================
+   USER DETAILS POPUP (EYE ICON)
+   ============================ */
+
+/* Fullscreen black overlay */
+.details-modal {
+  position: fixed;      /* Very important – makes popup center */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;  /* Center vertically */
+  justify-content: center; /* Center horizontally */
+  z-index: 3000;        /* Make sure it's above edit popup */
+}
+
+/* Popup box */
+.details-box {
+  background: #fff;
+  padding: 25px 35px;
+  width: 420px;
+  max-width: 95%;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  animation: popupOpen 0.25s ease-out;
+}
+
+/* Opening animation */
+@keyframes popupOpen {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Text rows */
+.details-grid p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Close button row */
+.details-btn-row {
+  margin-top: 22px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Close button */
+.details-close-btn {
+  padding: 8px 16px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.details-close-btn:hover {
+  background: #b91d2c;
+}
+/* Selected Row Highlight */
+.selected-row {
+  background: linear-gradient(90deg, #d8eefe, #eaf7ff);
+  border-left: 4px solid #3fa9f5;
+  transition: all 0.25s ease-in-out;
+}
+
+/* Hover effect on selected rows */
+.selected-row:hover {
+  background: linear-gradient(90deg, #cbe7fc, #e0f3ff);
+}
+
+/* Normal row hover (optional) */
+.user-table tbody tr:hover {
+  background-color: #f7f7f7;
+  transition: background 0.2s ease;
+}
+
+
+
+
+
+/* 🌈 Animated Colorful Gradient Letters */
+.colorful-text {
+  background: linear-gradient(
+    90deg,
+    #ff6ec7,
+    #ffcf33,
+    #42a5f5,
+    #d500f9,
+    #ff6ec7
+  );
+  background-size: 400%;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: 700;
+  letter-spacing: 1px;
+  animation: rainbowMove 6s linear infinite;
+}
+
+@keyframes rainbowMove {
+  0% {
+    background-position: 0%;
+  }
+  100% {
+    background-position: 400%;
+  }
+}
+
+/* Optional: Apply SORA font globally */
+* {
+  font-family: "Sora", sans-serif;
+}
+
+/* Row highlight */
+.selected-row {
+  background-color: #ffe0f0 !important;
+  transition: 0.25s ease-in-out;
+}
+
+.selected-row:hover {
+  background-color: #ffcee7 !important;
+}
+
+/* Title styling */
+.title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Table text */
+.user-table th,
+.user-table td {
+  font-size: 14px;
+}
